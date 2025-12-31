@@ -1,0 +1,27 @@
+<svg width="100%" height="260" viewBox="0 0 1200 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2027"></stop>
+      <stop offset="50%" stop-color="#203a43"></stop>
+      <stop offset="100%" stop-color="#2c5364"></stop>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" fill="url(#grad)"></rect>
+
+  <text x="60" y="95" font-size="42" fill="#ffffff" font-family="Segoe UI, sans-serif" font-weight="700">
+    Shuchih Negi
+  </text>
+
+  <text x="60" y="140" font-size="22" fill="#d1e8ff" font-family="Segoe UI, sans-serif">
+    AI • Machine Learning • Full-Stack • Builder
+  </text>
+
+  <text x="60" y="175" font-size="18" fill="#a8c7ff" font-family="Segoe UI, sans-serif">
+    CS Undergraduate @ TIET ’28 | Ex-Intern @ Build Fast with AI
+  </text>
+
+  <text x="60" y="210" font-size="16" fill="#9bbcff" font-family="Segoe UI, sans-serif">
+    github.com/Shuchih-Negi
+  </text>
+</svg>
